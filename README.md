@@ -18,19 +18,12 @@ A profile card UI built with Kotlin and Compose Multiplatform. Demonstrates layo
 ## Prerequisites
 
 - **JDK 17+** — `java -version`
-- **Gradle 8.10+** — or use the Gradle wrapper (`./gradlew`)
 
 ## Run the App
 
 ```bash
-# Clone the repo
 git clone https://github.com/GoCelesteAI/profile-card.git
 cd profile-card
-
-# Generate the Gradle wrapper (if not present)
-gradle wrapper
-
-# Run the app
 ./gradlew run
 ```
 
